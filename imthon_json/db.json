@@ -1,0 +1,148 @@
+{
+  "product": [
+    {
+      "img": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcSfKhq3GHRrkHkiUfg41ygEWfyF2E3RLMIuAOz4zpLkxL3vdxAR7Ze26auBECrISViuGtmxDEWbIs3vFcyVa16dUxPQ7fXqT-jaIcMQCPI1V_76ZKnjltrbwg1bWc2GK1hMXOEoUZ8&usqp=CAc",
+      "name": "qishki kurtka",
+      "raiting": "7.9",
+      "yili": "2001",
+      "price": "200000",
+      "id": "JglYiaCnp6w"
+    },
+    {
+      "img": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcSdOeCUaR5ax5t867TNhqTU6_tdYkSrQXemVv1X0inJ1q5uQjpXbA2uPSJ3z8JAMRdgxHC-pGIupX9IdtpoEeCqRT0lTe6SjB6oeFfsqCqY6sx4ve6nJgJJsRZmxSLP4ioQmAS7Rhg&usqp=CAc",
+      "name": "jemper",
+      "raiting": "8.9",
+      "yili": "2001",
+      "price": "299000",
+      "id": "vsLVbmZbTrc"
+    },
+    {
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKwNBUM_o22HHwx0EG9QKMvsHHLK3zjVmF4I8qNdjB6Q&s=10",
+      "name": "kastyum",
+      "raiting": "9.8",
+      "yili": "2000",
+      "price": "359000",
+      "id": "5zcLscCFjb0"
+    },
+    {
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYkc2KhtZv3uCiT9cdIX5YcNsk0q8NihFpI8gxhi8H7Q&s",
+      "name": "kiyim",
+      "raiting": "7.6",
+      "yili": "2001",
+      "price": "567000",
+      "id": "fBlRZOfKHBE"
+    },
+    {
+      "img": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcSfKhq3GHRrkHkiUfg41ygEWfyF2E3RLMIuAOz4zpLkxL3vdxAR7Ze26auBECrISViuGtmxDEWbIs3vFcyVa16dUxPQ7fXqT-jaIcMQCPI1V_76ZKnjltrbwg1bWc2GK1hMXOEoUZ8&usqp=CAc",
+      "name": "palto",
+      "raiting": "8.5",
+      "yili": "2023",
+      "price": "450000",
+      "id": "7hB44G8XZYQ"
+    },
+    {
+      "img": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcSdOeCUaR5ax5t867TNhqTU6_tdYkSrQXemVv1X0inJ1q5uQjpXbA2uPSJ3z8JAMRdgxHC-pGIupX9IdtpoEeCqRT0lTe6SjB6oeFfsqCqY6sx4ve6nJgJJsRZmxSLP4ioQmAS7Rhg&usqp=CAc",
+      "name": "sviter",
+      "raiting": "7.4",
+      "yili": "2022",
+      "price": "180000",
+      "id": "W1vP4lC74x4"
+    },
+    {
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYkc2KhtZv3uCiT9cdIX5YcNsk0q8NihFpI8gxhi8H7Q&s",
+      "name": "futbolka",
+      "raiting": "9.0",
+      "yili": "2024",
+      "price": "85000",
+      "id": "MoRyK_2qiHM"
+    },
+    {
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYkc2KhtZv3uCiT9cdIX5YcNsk0q8NihFpI8gxhi8H7Q&s",
+      "name": "jinsi shim",
+      "raiting": "8.2",
+      "yili": "2023",
+      "price": "220000",
+      "id": "8ge4t_Skr5Y"
+    },
+    {
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKwNBUM_o22HHwx0EG9QKMvsHHLK3zjVmF4I8qNdjB6Q&s=10",
+      "name": "klassik shim",
+      "raiting": "8.8",
+      "yili": "2021",
+      "price": "250000",
+      "id": "Q9nRwNi7LU8"
+    },
+    {
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKwNBUM_o22HHwx0EG9QKMvsHHLK3zjVmF4I8qNdjB6Q&s=10",
+      "name": "ko'ylak",
+      "raiting": "9.1",
+      "yili": "2024",
+      "price": "190000",
+      "id": "lHzX-nuibS0"
+    },
+    {
+      "img": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcSfKhq3GHRrkHkiUfg41ygEWfyF2E3RLMIuAOz4zpLkxL3vdxAR7Ze26auBECrISViuGtmxDEWbIs3vFcyVa16dUxPQ7fXqT-jaIcMQCPI1V_76ZKnjltrbwg1bWc2GK1hMXOEoUZ8&usqp=CAc",
+      "name": "vetrovka",
+      "raiting": "7.7",
+      "yili": "2022",
+      "price": "310000",
+      "id": "GVYBDWLuVh4"
+    },
+    {
+      "img": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcSdOeCUaR5ax5t867TNhqTU6_tdYkSrQXemVv1X0inJ1q5uQjpXbA2uPSJ3z8JAMRdgxHC-pGIupX9IdtpoEeCqRT0lTe6SjB6oeFfsqCqY6sx4ve6nJgJJsRZmxSLP4ioQmAS7Rhg&usqp=CAc",
+      "name": "kardigan",
+      "raiting": "8.0",
+      "yili": "2023",
+      "price": "275000",
+      "id": "OQbORzJsF7E"
+    },
+    {
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYkc2KhtZv3uCiT9cdIX5YcNsk0q8NihFpI8gxhi8H7Q&s",
+      "name": "sportivniy kostyum",
+      "raiting": "9.3",
+      "yili": "2024",
+      "price": "420000",
+      "id": "ybcRb0CCNeg"
+    },
+    {
+      "img": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcSfKhq3GHRrkHkiUfg41ygEWfyF2E3RLMIuAOz4zpLkxL3vdxAR7Ze26auBECrISViuGtmxDEWbIs3vFcyVa16dUxPQ7fXqT-jaIcMQCPI1V_76ZKnjltrbwg1bWc2GK1hMXOEoUZ8&usqp=CAc",
+      "name": "puxovik",
+      "raiting": "9.5",
+      "yili": "2024",
+      "price": "650000",
+      "id": "ciNo0w4fqbY"
+    },
+    {
+      "img": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcSdOeCUaR5ax5t867TNhqTU6_tdYkSrQXemVv1X0inJ1q5uQjpXbA2uPSJ3z8JAMRdgxHC-pGIupX9IdtpoEeCqRT0lTe6SjB6oeFfsqCqY6sx4ve6nJgJJsRZmxSLP4ioQmAS7Rhg&usqp=CAc",
+      "name": "tolstovka",
+      "raiting": "8.4",
+      "yili": "2022",
+      "price": "230000",
+      "id": "F5Dbg6saoBI"
+    },
+    {
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKwNBUM_o22HHwx0EG9QKMvsHHLK3zjVmF4I8qNdjB6Q&s=10",
+      "name": "pidjak",
+      "raiting": "9.2",
+      "yili": "2023",
+      "price": "480000",
+      "id": "RzQp4HHTH2Q"
+    },
+    {
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYkc2KhtZv3uCiT9cdIX5YcNsk0q8NihFpI8gxhi8H7Q&s",
+      "name": "polo futbolka",
+      "raiting": "8.6",
+      "yili": "2024",
+      "price": "145000",
+      "id": "O_ydmSTE45k"
+    },
+    {
+      "img": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcSfKhq3GHRrkHkiUfg41ygEWfyF2E3RLMIuAOz4zpLkxL3vdxAR7Ze26auBECrISViuGtmxDEWbIs3vFcyVa16dUxPQ7fXqT-jaIcMQCPI1V_76ZKnjltrbwg1bWc2GK1hMXOEoUZ8&usqp=CAc",
+      "name": "nimcha",
+      "raiting": "7.8",
+      "yili": "2023",
+      "price": "260000",
+      "id": "J5XW9k-7BbM"
+    }
+  ]
+}
